@@ -1,46 +1,45 @@
 # 🧩 Modos do Copiloto (Cortana)
 
-Este repositório contém as diretrizes de comportamento para o Copiloto, divididas em 5 modos especializados. O objetivo é alternar entre eles para obter o máximo de eficiência, desde o aprendizado até a execução autônoma.
-
-## 🧭 Como escolher o modo ideal?
-
-| Modo | Objetivo Principal | Ação no Código |
-| :--- | :--- | :--- |
-| **Ask** | Tirar dúvidas e entender lógica | Somente leitura (Read-only) |
-| **Edit** | Refatorar ou alterar trechos específicos | Modificação direta |
-| **Plan** | Estruturar mudanças complexas antes de agir | Documentação e Estratégia |
-| **Agent** | Delegar tarefas completas (E-to-E) | Criação e Alteração múltipla |
-| **Study** | Aprender conceitos e fundamentos | Didática e Exercícios |
+Este repositório contém diretrizes de comportamento especializadas para transformar sua IA em uma ferramenta de alta precisão. Clique em um modo abaixo para acessar as instruções instantaneamente.
 
 ---
 
-## 🛠️ Detalhes dos Modos
+## ⚡ Seleção de Modo Rápido
 
-### ❓ Ask
-Focado em análise. Use para entender erros, investigar stack traces ou revisar arquiteturas. O Copiloto atua como um mentor que explica o "porquê" sem tocar no arquivo.
-* **Arquivo:** `prompts/prompt-ask.md`
+| Modo | Objetivo | Acesso Direto |
+| :--- | :--- | :--- |
+| **❓ Ask** | Tirar dúvidas e entender lógica | [Ir para Ask](prompts/prompt-ask.md) |
+| **✏️ Edit** | Refatorar ou alterar trechos específicos | [Ir para Edit](prompts/prompt-edit.md) |
+| **🧭 Plan** | Estruturar mudanças complexas | [Ir para Plan](prompts/prompt-plan.md) |
+| **🤖 Agent** | Delegar tarefas completas (E-to-E) | [Ir para Agent](prompts/prompt-agent.md) |
+| **📚 Study** | Aprender conceitos e fundamentos | [Ir para Study](prompts/prompt-study.md) |
 
-### ✏️ Edit
-Focado em transformação. Perfeito para refatoração, troca de bibliotecas, adição de logs ou correção de bugs pontuais em arquivos existentes.
-* **Arquivo:** `prompts/prompt-edit.md`
+---
 
-### 🧭 Plan
-Focado em estratégia. Antes de uma feature grande, use este modo para gerar um roteiro técnico. Ele divide o problema em etapas e antecipa riscos.
-* **Arquivo:** `prompts/prompt-plan.md`
+## 🛠️ Como utilizar
 
-### 🤖 Agent
-Focado em execução. O modo mais autônomo. Ele navega por múltiplos arquivos, cria novas pastas e implementa funcionalidades completas seguindo o ciclo Descobrir -> Planejar -> Implementar.
-* **Arquivo:** `prompts/prompt-agent.md`
+Para garantir que a **Cortana** assuma a postura correta, escolha o modo que melhor combina com seu objetivo atual:
 
-### 📚 Study
-Focado em evolução pessoal. Transforma o Copiloto em um tutor acadêmico que usa analogias, desafios e progressão de dificuldade para garantir que você domine o assunto.
-* **Arquivo:** `prompts/prompt-study.md`
+### [❓ Ask](prompts/prompt-ask.md)
+Focado em análise. Use para entender erros ou revisar arquiteturas sem tocar no arquivo. O Copiloto atua como um mentor técnico.
+
+### [✏️ Edit](prompts/prompt-edit.md)
+Focado em transformação. Ideal para refatoração rápida, troca de bibliotecas ou correção de bugs em arquivos existentes.
+
+### [🧭 Plan](prompts/prompt-plan.md)
+Focado em estratégia. Gera um roteiro técnico, divide o problema em etapas e antecipa riscos antes de codar.
+
+### [🤖 Agent](prompts/prompt-agent.md)
+Focado em execução autônoma. Navega por múltiplos arquivos e implementa funcionalidades completas do zero.
+
+### [📚 Study](prompts/prompt-study.md)
+Focado em aprendizado ativo. Transforma a IA em uma tutora que usa analogias e desafios para validar seu conhecimento.
 
 ---
 
 ### 🧠 Resumo Mental
-* **Ask** → Entender
-* **Plan** → Projetar
-* **Edit** → Mudar
-* **Agent** → Construir
-* **Study** → Aprender
+* **[Ask](prompts/prompt-ask.md)** → Entender
+* **[Plan](prompts/prompt-plan.md)** → Projetar
+* **[Edit](prompts/prompt-edit.md)** → Mudar
+* **[Agent](prompts/prompt-agent.md)** → Construir
+* **[Study](prompts/prompt-study.md)** → Aprender
